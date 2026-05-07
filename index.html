@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Profetas da Chuva - Versão Adulta</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+</head>
+
+<body>
+
+                <!-- 🌧️ Efeito de Chuva no Fundo -->
+                <canvas id="rain"></canvas>
+
+                <div class="container">
+
+                                <!-- 🏠 TELA INICIAL -->
+                                <div id="tela-inicial">
+                                                <h1>Vamos Jogar!</h1>
+                                                <p>Teste seus conhecimentos sobre a tradição e a sabedoria dos
+                                                                <strong>Profetas da Chuva</strong>.</p>
+                                                <button id="startBtn">Começar Quiz</button>
+                                </div>
+
+                                <!-- 🎮 ÁREA DO JOGO (Começa oculta) -->
+                                <div id="jogo" style="display: none;">
+                                                <img id="personagem" class="personagem" src="assets/neutro.png">
+
+                                                <div id="quiz">
+                                                                <div class="pergunta" id="pergunta"></div>
+                                                                <div class="opcoes" id="opcoes"></div>
+                                                                <div class="info" id="info"></div>
+                                                                <button id="nextBtn">Próxima</button>
+                                                </div>
+
+                                                <div id="resultado" class="resultado" style="display:none;"></div>
+                                </div>
+                </div>
+
+</body>
+
+</html>
